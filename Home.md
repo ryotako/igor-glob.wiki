@@ -25,5 +25,5 @@ glob("root:**1") //-> {"root:folder1", "root:folder1:subfolder1", "root:folder2:
 glob(":**:V_flag") // -> {":folder1:subfolder1:V_flag"}
 ```
 
-## Test
+## テスト
 この関数は[igor-unit-testing-framework](https://github.com/t-b/igor-unit-testing-framework)を用いてテストされています．
